@@ -1,0 +1,1 @@
+[Apuntes de calculo diferencial ](https://www.youtube.com/watch?v=f0JYhiLD2wg)
